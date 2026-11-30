@@ -3,6 +3,8 @@
 > *Zamanı dondur. Yolunu fırçayla çiz. Bırak — ve çizdiğin her şey kesilsin.*
 > *Oda bittiğinde dövüşün bir sumi-e tablosuna dönüşür.*
 
+![ENSŌ](docs/cover.png)
+
 **▶ Tarayıcıda oyna: [nakzist.itch.io/enso](https://nakzist.itch.io/enso)**
 
 ![Oynanış](docs/gameplay.jpg)
