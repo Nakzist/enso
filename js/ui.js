@@ -164,7 +164,8 @@ const UI = {
     this.text(c, `${P.grade.k}  ${P.grade.name}`, W / 2, py + ph + 52, 30, { color: PAL.paper, alpha: a });
     const s = P.stats;
     this.text(c, `${s.kills} gölge  ·  ${s.ensos} ensō  ·  en uzun nefes ${s.maxCombo}  ·  ${s.hits} yara  ·  ${s.time.toFixed(1)} sn`, W / 2, py + ph + 90, 18, { color: PAL.paper, alpha: a * 0.75 });
-    this.text(c, 'S: resmi kaydet     ·     tıkla: devam', W / 2, H - 28, 16, { color: PAL.paper, alpha: a * (0.5 + 0.2 * Math.sin(t * 3)) });
+    if (G.savedT != null && G.t - G.savedT < 2) this.text(c, 'Resim indirildi ✓  (İndirilenler klasörü)', W / 2, H - 28, 18, { color: '#e07a6e' });
+    else this.text(c, 'P: resmi PNG olarak indir     ·     tıkla / Space: devam', W / 2, H - 28, 16, { color: PAL.paper, alpha: a * (0.5 + 0.2 * Math.sin(t * 3)) });
   },
 
   // ---------------- seçimler ----------------
@@ -244,7 +245,8 @@ const UI = {
       c.drawImage(g[i].thumb, x, y, tw, th); c.globalAlpha = 1;
     }
     if (!g.length) this.text(c, '— boş —', W / 2, 300, 22, { italic: true, alpha: 0.4 });
-    if (t > 1.2) this.text(c, 'tıkla / R: yeni sayfa     ·     S: son resmi kaydet     ·     ESC: başlık', W / 2, H - 36, 18, { alpha: 0.55 + 0.2 * Math.sin(t * 3) });
+    if (G.savedT != null && G.t - G.savedT < 2) this.text(c, 'Resim indirildi ✓  (İndirilenler klasörü)', W / 2, H - 36, 18, { color: PAL.red });
+    else if (t > 1.2) this.text(c, 'tıkla / R: yeni sayfa     ·     P: son resmi indir     ·     ESC: başlık', W / 2, H - 36, 18, { alpha: 0.55 + 0.2 * Math.sin(t * 3) });
   },
 
   drawCursor(c) {

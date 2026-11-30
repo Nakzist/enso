@@ -444,7 +444,7 @@ const Game = {
         this.updatePlay(dt); break;
       case 'painting':
         if (!this.painting.stamped && this.sceneT > 3.0) { this.painting.stamped = true; SFX.stamp(); }
-        if (Input.hit('KeyS')) { Painting.save(this.painting, this.papers[this.chapter]); SFX.ui(); }
+        if (Input.hit('KeyP')) { Painting.save(this.painting, this.papers[this.chapter]); SFX.stamp(); this.savedT = this.t; }
         if (Input.mPressed[0] || Input.hit('Enter') || Input.hit('Space')) {
           if (this.sceneT < 3.3) { this.sceneT = 3.3; } else { SFX.ui(); this.afterPainting(); }
         }
@@ -467,7 +467,7 @@ const Game = {
           if (Input.hit('KeyR') || Input.mPressed[0]) { SFX.ui(); this.newRun(); }
           else if (Input.hit('Escape')) this.toTitle();
         }
-        if (Input.hit('KeyS') && this.run.gallery.length) { const g = this.run.gallery[this.run.gallery.length - 1]; Painting.save(g.data, this.papers[PALETTES.indexOf(g.data.pal)]); }
+        if (Input.hit('KeyP') && this.run.gallery.length) { const g = this.run.gallery[this.run.gallery.length - 1]; Painting.save(g.data, this.papers[PALETTES.indexOf(g.data.pal)]); SFX.stamp(); this.savedT = this.t; }
         break;
     }
   },

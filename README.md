@@ -28,7 +28,7 @@ Every fight you finish is turned into a unique ink painting you can save. The ga
 | **Sağ tık (çizerken)** | Çizimi iptal et, mürekkebi geri al |
 | **Space** | Hızlı kaçınma (mürekkep harcar) |
 | **Esc** | Duraklat (aldığın mühürleri gösterir) |
-| **S** (tablo ekranında) | Dövüşünün resmini PNG olarak kaydet |
+| **P** (tablo ekranında) | Dövüşünün resmini PNG olarak indir |
 | **M** / **F** | Ses aç-kapat / FPS göstergesi |
 
 Gamepad: sol çubuk hareket, sağ çubuk imleç, RT basılı tut = çiz, A = kaçın, LT = iptal, START = duraklat.
